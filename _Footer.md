@@ -1,0 +1,1 @@
+[Shopify](https://girl-in-paradise-wares.myshopify.com)
